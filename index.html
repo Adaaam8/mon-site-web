@@ -1,0 +1,969 @@
+<html lang="fr"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AGS Concept — Création de sites web</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://code.iconify.design/3/3.1.1/iconify.min.js"></script>
+<link id="all-fonts-link-font-geist" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-geist">.font-geist { font-family: 'Geist', sans-serif !important; }</style><link id="all-fonts-link-font-roboto" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-roboto">.font-roboto { font-family: 'Roboto', sans-serif !important; }</style><link id="all-fonts-link-font-montserrat" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-montserrat">.font-montserrat { font-family: 'Montserrat', sans-serif !important; }</style><link id="all-fonts-link-font-poppins" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-poppins">.font-poppins { font-family: 'Poppins', sans-serif !important; }</style><link id="all-fonts-link-font-playfair" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;900&amp;display=swap"><style id="all-fonts-style-font-playfair">.font-playfair { font-family: 'Playfair Display', serif !important; }</style><link id="all-fonts-link-font-instrument-serif" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:wght@400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-instrument-serif">.font-instrument-serif { font-family: 'Instrument Serif', serif !important; }</style><link id="all-fonts-link-font-merriweather" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&amp;display=swap"><style id="all-fonts-style-font-merriweather">.font-merriweather { font-family: 'Merriweather', serif !important; }</style><link id="all-fonts-link-font-bricolage" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-bricolage">.font-bricolage { font-family: 'Bricolage Grotesque', sans-serif !important; }</style><link id="all-fonts-link-font-jakarta" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-jakarta">.font-jakarta { font-family: 'Plus Jakarta Sans', sans-serif !important; }</style><link id="all-fonts-link-font-manrope" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-manrope">.font-manrope { font-family: 'Manrope', sans-serif !important; }</style><link id="all-fonts-link-font-space-grotesk" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-space-grotesk">.font-space-grotesk { font-family: 'Space Grotesk', sans-serif !important; }</style><link id="all-fonts-link-font-work-sans" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-work-sans">.font-work-sans { font-family: 'Work Sans', sans-serif !important; }</style><link id="all-fonts-link-font-pt-serif" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&amp;display=swap"><style id="all-fonts-style-font-pt-serif">.font-pt-serif { font-family: 'PT Serif', serif !important; }</style><link id="all-fonts-link-font-geist-mono" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-geist-mono">.font-geist-mono { font-family: 'Geist Mono', monospace !important; }</style><link id="all-fonts-link-font-space-mono" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap"><style id="all-fonts-style-font-space-mono">.font-space-mono { font-family: 'Space Mono', monospace !important; }</style><link id="all-fonts-link-font-quicksand" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-quicksand">.font-quicksand { font-family: 'Quicksand', sans-serif !important; }</style><link id="all-fonts-link-font-nunito" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-nunito">.font-nunito { font-family: 'Nunito', sans-serif !important; }</style><link id="all-fonts-link-font-newsreader" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..800&amp;display=swap"><style id="all-fonts-style-font-newsreader">.font-newsreader { font-family: 'Newsreader', serif !important; }</style><link id="all-fonts-link-font-google-sans-flex" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-google-sans-flex">.font-google-sans-flex { font-family: 'Google Sans Flex', sans-serif !important; }</style><link id="all-fonts-link-font-oswald" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-oswald">.font-oswald { font-family: 'Oswald', sans-serif !important; }</style><link id="all-fonts-link-font-dm-sans" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-dm-sans">.font-dm-sans { font-family: 'DM Sans', sans-serif !important; }</style></head>
+<body class="min-h-screen bg-slate-950 text-slate-100 antialiased selection:bg-sky-500/20 selection:text-slate-100">
+  <!-- Background -->
+  <div class="pointer-events-none fixed inset-0 -z-10">
+    <div class="absolute inset-0 bg-[radial-gradient(60rem_40rem_at_20%_10%,rgba(56,189,248,0.18),transparent_55%),radial-gradient(50rem_30rem_at_80%_0%,rgba(168,85,247,0.16),transparent_55%),radial-gradient(60rem_35rem_at_50%_100%,rgba(34,197,94,0.10),transparent_60%)]"></div>
+    <div class="absolute inset-0 bg-slate-950/40"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-slate-950/70 backdrop-blur-xl">
+    <div class="flex sm:px-6 w-full max-w-6xl mr-auto ml-auto pt-3 pr-4 pb-3 pl-4 items-center justify-between">
+      <a href="#top" class="group inline-flex items-center gap-3">
+        <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-white/5 ring-1 ring-white/10">
+          <span class="text-sm font-semibold tracking-tight text-slate-100">AGS</span>
+        </div>
+        <div class="leading-tight">
+          <div class="text-sm font-semibold tracking-tight text-slate-100">AGS Concept</div>
+          <div class="text-xs text-slate-300/80">Création de sites web sur-mesure</div>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-1 md:flex">
+        <a href="#services" class="hover:bg-white/5 hover:text-slate-100 text-sm text-slate-300 rounded-lg pt-2 pr-3 pb-2 pl-3">Services</a>
+        <a href="#process" class="rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-white/5 hover:text-slate-100">Méthode</a>
+        <a href="#realisations" class="rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-white/5 hover:text-slate-100">Réalisations</a>
+        <a href="#faq" class="rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-white/5 hover:text-slate-100">FAQ</a>
+        <a href="#contact" class="ml-1 inline-flex items-center gap-2 rounded-lg bg-white text-slate-900 px-3 py-2 text-sm font-semibold hover:bg-white/90">
+          <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:send" data-width="18" data-height="18" data-stroke-width="1.5" class=""><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11zm7.318-19.539l-10.94 10.939" class=""></path></svg>
+          Demander un devis
+        </a>
+      </nav>
+
+      <button id="menuBtn" class="md:hidden inline-flex items-center gap-2 rounded-lg bg-white/5 px-3 py-2 text-sm text-slate-100 ring-1 ring-white/10 hover:bg-white/10">
+        <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:menu" data-width="18" data-height="18" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5h16M4 12h16M4 19h16"></path></svg>
+        Menu
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="hidden border-t border-white/10 bg-slate-950/70 backdrop-blur-xl">
+      <div class="mx-auto w-full max-w-6xl px-4 py-3 sm:px-6">
+        <div class="grid gap-2">
+          <a href="#services" class="rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-white/5 hover:text-slate-100">Services</a>
+          <a href="#process" class="rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-white/5 hover:text-slate-100">Méthode</a>
+          <a href="#realisations" class="rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-white/5 hover:text-slate-100">Réalisations</a>
+          <a href="#faq" class="rounded-lg px-3 py-2 text-sm text-slate-300 hover:bg-white/5 hover:text-slate-100">FAQ</a>
+          <a href="#contact" class="mt-1 inline-flex items-center justify-center gap-2 rounded-lg bg-white text-slate-900 px-3 py-2 text-sm font-semibold hover:bg-white/90">
+            <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:send" data-width="18" data-height="18" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11zm7.318-19.539l-10.94 10.939"></path></svg>
+            Demander un devis
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main id="top" class="mx-auto w-full max-w-6xl px-4 sm:px-6">
+    <!-- Hero -->
+    <section class="sm:py-16 pt-12 pb-12">
+      <div class="grid items-center gap-10 lg:grid-cols-2">
+        <div class="">
+          <div class="inline-flex items-center gap-2 rounded-full bg-white/5 px-3 py-1 text-xs text-slate-200 ring-1 ring-white/10">
+            <span class="inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
+            Disponible pour nouveaux projets
+          </div>
+
+          <h1 class="mt-5 text-4xl font-semibold tracking-tight text-slate-100 sm:text-5xl">
+             Vous êtes expert dans votre domaine.<br>
+            <span class="text-slate-500">Votre site web doit l'être aussi.</span>
+          </h1>
+
+          <p class="mt-4 text-sm leading-relaxed text-slate-300 sm:text-base">
+            AGS Concept conçoit des sites vitrine et pages de vente pour entreprises, artisans et commerces.
+            Que vous n'ayez aucune présence en ligne ou un site vieillissant, nous créons l'outil sur-mesure qui reflète le sérieux de votre activité.
+          </p>
+
+          <div class="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
+            <a href="#contact" class="inline-flex items-center justify-center gap-2 rounded-lg bg-white px-4 py-3 text-sm font-semibold text-slate-900 hover:bg-white/90">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:sparkles" data-width="18" data-height="18" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594zM20 2v4m2-2h-4"></path><circle cx="4" cy="20" r="2"></circle></g></svg>
+              Obtenir un devis gratuit
+            </a>
+            <a href="#realisations" class="inline-flex items-center justify-center gap-2 rounded-lg bg-white/5 px-4 py-3 text-sm font-semibold text-slate-100 ring-1 ring-white/10 hover:bg-white/10">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:layout-template" data-width="18" data-height="18" data-stroke-width="1.5" class=""><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="18" height="7" x="3" y="3" rx="1"></rect><rect width="9" height="7" x="3" y="14" rx="1"></rect><rect width="5" height="7" x="16" y="14" rx="1"></rect></g></svg>
+              Voir des exemples
+            </a>
+          </div>
+
+          <div class="mt-7 grid grid-cols-1 gap-3 sm:grid-cols-3">
+            <div class="rounded-xl bg-white/5 p-4 ring-1 ring-white/10">
+              <div class="flex items-center gap-2 text-xs text-slate-300">
+                <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:gauge" data-width="18" data-height="18" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m12 14l4-4M3.34 19a10 10 0 1 1 17.32 0"></path></svg>
+                Performance
+              </div>
+              <div class="mt-2 text-sm font-semibold tracking-tight text-slate-100">Rapide &amp; optimisé</div>
+              <div class="mt-1 text-xs text-slate-300/90">Chargement fluide sur mobile.</div>
+            </div>
+            <div class="rounded-xl bg-white/5 p-4 ring-1 ring-white/10">
+              <div class="flex items-center gap-2 text-xs text-slate-300">
+                <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:search" data-width="18" data-height="18" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m21 21l-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></g></svg>
+                Visibilité
+              </div>
+              <div class="mt-2 text-sm font-semibold tracking-tight text-slate-100">SEO de base</div>
+              <div class="mt-1 text-xs text-slate-300/90">Structure claire &amp; métadonnées.</div>
+            </div>
+            <div class="rounded-xl bg-white/5 p-4 ring-1 ring-white/10">
+              <div class="flex items-center gap-2 text-xs text-slate-300">
+                <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:handshake" data-width="18" data-height="18" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m11 17l2 2a1 1 0 1 0 3-3"></path><path d="m14 14l2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"></path><path d="m21 3l1 11h-2M3 3L2 14l6.5 6.5a1 1 0 1 0 3-3M3 4h8"></path></g></svg>
+                Accompagnement
+              </div>
+              <div class="mt-2 text-sm font-semibold tracking-tight text-slate-100">Simple &amp; humain</div>
+              <div class="mt-1 text-xs text-slate-300/90">De l’idée à la mise en ligne.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 overflow-hidden">
+            <div class="border-b border-white/10 bg-slate-950/30">
+              <div class="flex items-center justify-between px-4 py-3">
+                <div class="flex items-center gap-2">
+                  <span class="h-2 w-2 rounded-full bg-rose-400/80"></span>
+                  <span class="h-2 w-2 rounded-full bg-amber-300/80"></span>
+                  <span class="h-2 w-2 rounded-full bg-emerald-400/80"></span>
+                </div>
+                <div class="text-xs text-slate-300">Aperçu — Site vitrine</div>
+              </div>
+            </div>
+
+            <div class="p-5 sm:p-6">
+              <div class="rounded-xl bg-gradient-to-b from-white/8 to-white/3 ring-1 ring-white/10 p-5">
+                <div class="flex items-start justify-between gap-4">
+                  <div class="">
+                    <div class="text-xs text-slate-300">Exemple de section</div>
+                    <div class="mt-1 text-lg font-semibold tracking-tight text-slate-100">Artisan • Services • Contact</div>
+                    <div class="mt-2 text-sm text-slate-300 leading-relaxed">
+                      Un design propre, des appels à l’action visibles, et un contenu qui inspire confiance.
+                    </div>
+                  </div>
+                  <div class="hidden sm:flex h-11 w-11 items-center justify-center rounded-xl bg-white/5 ring-1 ring-white/10">
+                    <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="22" height="22" viewBox="0 0 24 24" data-icon="lucide:globe" data-width="22" data-height="22" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20a14.5 14.5 0 0 0 0-20M2 12h20"></path></g></svg>
+                  </div>
+                </div>
+
+                <div class="mt-5 grid gap-3 sm:grid-cols-2">
+                  <div class="rounded-xl bg-white/5 p-4 ring-1 ring-white/10">
+                    <div class="flex items-center gap-2 text-xs text-slate-300">
+                      <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:smartphone" data-width="18" data-height="18" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect><path d="M12 18h.01"></path></g></svg>
+                      Responsive
+                    </div>
+                    <div class="mt-2 text-sm font-semibold tracking-tight">Mobile-first</div>
+                    <div class="mt-1 text-xs text-slate-300/90">Conçu pour les écrans modernes.</div>
+                  </div>
+                  <div class="rounded-xl bg-white/5 p-4 ring-1 ring-white/10">
+                    <div class="flex items-center gap-2 text-xs text-slate-300">
+                      <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:shield-check" data-width="18" data-height="18" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12l2 2l4-4"></path></g></svg>
+                      Fiable
+                    </div>
+                    <div class="mt-2 text-sm font-semibold tracking-tight">Sécurisé</div>
+                    <div class="mt-1 text-xs text-slate-300/90">Bonnes pratiques &amp; mises à jour.</div>
+                  </div>
+                </div>
+
+                <div class="mt-5 rounded-xl bg-slate-950/40 ring-1 ring-white/10 p-4">
+                  <div class="flex items-center justify-between gap-4">
+                    <div class="">
+                      <div class="text-xs text-slate-300">Conversion</div>
+                      <div class="mt-1 text-sm font-semibold tracking-tight text-slate-100">Un bouton “Devis” toujours visible</div>
+                    </div>
+                    <div class="inline-flex items-center gap-2 rounded-lg bg-white px-3 py-2 text-xs font-semibold text-slate-900">
+                      <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:phone" data-width="16" data-height="16" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"></path></svg>
+                      Appeler
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-4 flex flex-wrap items-center gap-2 text-xs text-slate-300">
+                <span class="inline-flex items-center gap-2 rounded-full bg-white/5 px-3 py-1 ring-1 ring-white/10">
+                  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:clock" data-width="16" data-height="16" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 6v6l4 2"></path><circle cx="12" cy="12" r="10"></circle></g></svg>
+                  Délai maîtrisé
+                </span>
+                <span class="inline-flex items-center gap-2 rounded-full bg-white/5 px-3 py-1 ring-1 ring-white/10">
+                  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:palette" data-width="16" data-height="16" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 22a1 1 0 0 1 0-20a10 9 0 0 1 10 9a5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z"></path><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle></g></svg>
+                  Identité visuelle
+                </span>
+                <span class="inline-flex items-center gap-2 rounded-full bg-white/5 px-3 py-1 ring-1 ring-white/10">
+                  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:settings" data-width="16" data-height="16" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0a2.34 2.34 0 0 0 3.319 1.915a2.34 2.34 0 0 1 2.33 4.033a2.34 2.34 0 0 0 0 3.831a2.34 2.34 0 0 1-2.33 4.033a2.34 2.34 0 0 0-3.319 1.915a2.34 2.34 0 0 1-4.659 0a2.34 2.34 0 0 0-3.32-1.915a2.34 2.34 0 0 1-2.33-4.033a2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"></path><circle cx="12" cy="12" r="3"></circle></g></svg>
+                  Maintenance optionnelle
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="absolute -bottom-6 -right-4 hidden sm:block">
+            <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-4 backdrop-blur-xl">
+              <div class="flex items-center gap-3">
+                <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-400/15 text-emerald-200 ring-1 ring-emerald-400/20">
+                  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="20" height="20" viewBox="0 0 24 24" data-icon="lucide:check-circle" data-width="20" data-height="20" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M21.801 10A10 10 0 1 1 17 3.335"></path><path d="m9 11l3 3L22 4"></path></g></svg>
+                </div>
+                <div>
+                  <div class="text-sm font-semibold tracking-tight">Prêt à publier</div>
+                  <div class="text-xs text-slate-300/90">Contenu + SEO + formulaire</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Logos / Trust -->
+    <section class="pb-10 sm:pb-14">
+      <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-5 sm:p-6">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <div class="text-xs text-slate-300">Idéal pour</div>
+            <div class="mt-1 text-lg font-semibold tracking-tight text-slate-100">Entreprises, artisans, commerces &amp; indépendants</div>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="rounded-full bg-white/5 px-3 py-1 text-xs text-slate-200 ring-1 ring-white/10">Plombier</span>
+            <span class="rounded-full bg-white/5 px-3 py-1 text-xs text-slate-200 ring-1 ring-white/10">Restaurant</span>
+            <span class="rounded-full bg-white/5 px-3 py-1 text-xs text-slate-200 ring-1 ring-white/10">Boutique</span>
+            <span class="rounded-full bg-white/5 px-3 py-1 text-xs text-slate-200 ring-1 ring-white/10">Coach</span>
+            <span class="rounded-full bg-white/5 px-3 py-1 text-xs text-slate-200 ring-1 ring-white/10">PME</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-12 sm:py-16">
+      <div class="flex items-end justify-between gap-6">
+        <div class="">
+          <div class="text-xs text-slate-300">Services</div>
+          <h2 class="mt-2 text-3xl font-semibold tracking-tight text-slate-100 sm:text-4xl">Tout ce qu’il faut pour une présence en ligne solide</h2>
+          <p class="mt-3 text-sm text-slate-300 sm:text-base">Des livrables clairs, un résultat propre, et des options selon vos besoins.</p>
+        </div>
+      </div>
+
+      <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="rounded-2xl bg-white/5 p-6 ring-1 ring-white/10">
+          <div class="flex items-center justify-between">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-white/5 ring-1 ring-white/10">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="22" height="22" viewBox="0 0 24 24" data-icon="lucide:panels-top-left" data-width="22" data-height="22" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M3 9h18M9 21V9"></path></g></svg>
+            </div>
+            <span class="text-xs text-slate-300">Vitrine</span>
+          </div>
+          <div class="mt-4 text-lg font-semibold tracking-tight">Site vitrine</div>
+          <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+            Présentation de votre activité, services, galerie, témoignages, et contact.
+          </p>
+          <ul class="mt-4 space-y-2 text-xs text-slate-300">
+            <li class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:check" data-width="16" data-height="16" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"></path></svg>
+              Structure claire &amp; navigation simple
+            </li>
+            <li class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:check" data-width="16" data-height="16" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"></path></svg>
+              Responsive mobile/tablette/desktop
+            </li>
+            <li class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:check" data-width="16" data-height="16" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"></path></svg>
+              Formulaire de contact
+            </li>
+          </ul>
+        </div>
+
+        <div class="rounded-2xl bg-white/5 p-6 ring-1 ring-white/10">
+          <div class="flex items-center justify-between">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-white/5 ring-1 ring-white/10">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="22" height="22" viewBox="0 0 24 24" data-icon="lucide:wand-2" data-width="22" data-height="22" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m21.64 3.64l-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72M14 7l3 3M5 6v4m14 4v4M10 2v2M7 8H3m18 8h-4M11 3H9"></path></svg>
+            </div>
+            <span class="text-xs text-slate-300">Conversion</span>
+          </div>
+          <div class="mt-4 text-lg font-semibold tracking-tight">Page de vente / Landing</div>
+          <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+            Une page pensée pour transformer : offre, bénéfices, preuve sociale, CTA.
+          </p>
+          <ul class="mt-4 space-y-2 text-xs text-slate-300">
+            <li class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:check" data-width="16" data-height="16" data-stroke-width="1.5" class=""><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"></path></svg>
+              Message clair &amp; sections efficaces
+            </li>
+            <li class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:check" data-width="16" data-height="16" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"></path></svg>
+              Appels à l’action visibles
+            </li>
+            <li class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:check" data-width="16" data-height="16" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"></path></svg>
+              Optimisation vitesse &amp; lisibilité
+            </li>
+          </ul>
+        </div>
+
+        <div class="rounded-2xl bg-white/5 p-6 ring-1 ring-white/10">
+          <div class="flex items-center justify-between">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-white/5 ring-1 ring-white/10">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="22" height="22" viewBox="0 0 24 24" data-icon="lucide:search-check" data-width="22" data-height="22" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m8 11l2 2l4-4"></path><circle cx="11" cy="11" r="8"></circle><path d="m21 21l-4.3-4.3"></path></g></svg>
+            </div>
+            <span class="text-xs text-slate-300">SEO</span>
+          </div>
+          <div class="mt-4 text-lg font-semibold tracking-tight">Référencement de base</div>
+          <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+            Bonnes pratiques : titres, descriptions, structure, accessibilité, performance.
+          </p>
+          <ul class="mt-4 space-y-2 text-xs text-slate-300">
+            <li class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:check" data-width="16" data-height="16" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"></path></svg>
+              Métadonnées &amp; balises propres
+            </li>
+            <li class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:check" data-width="16" data-height="16" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"></path></svg>
+              Contenu structuré (Hn)
+            </li>
+            <li class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:check" data-width="16" data-height="16" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"></path></svg>
+              Conseils mots-clés &amp; pages utiles
+            </li>
+          </ul>
+        </div>
+
+        <div class="rounded-2xl bg-white/5 p-6 ring-1 ring-white/10">
+          <div class="flex items-center justify-between">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-white/5 ring-1 ring-white/10">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="22" height="22" viewBox="0 0 24 24" data-icon="lucide:brush" data-width="22" data-height="22" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m11 10l3 3m-7.5 8A3.5 3.5 0 1 0 3 17.5a2.62 2.62 0 0 1-.708 1.792A1 1 0 0 0 3 21z"></path><path d="M9.969 17.031L21.378 5.624a1 1 0 0 0-3.002-3.002L6.967 14.031"></path></g></svg>
+            </div>
+            <span class="text-xs text-slate-300">Design</span>
+          </div>
+          <div class="mt-4 text-lg font-semibold tracking-tight">Identité &amp; contenu</div>
+          <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+            Harmonisation couleurs/typos, mise en page, hiérarchie, aide au contenu.
+          </p>
+          <ul class="mt-4 space-y-2 text-xs text-slate-300">
+            <li class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:check" data-width="16" data-height="16" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"></path></svg>
+              Style cohérent &amp; moderne
+            </li>
+            <li class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:check" data-width="16" data-height="16" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"></path></svg>
+              Sections lisibles &amp; convaincantes
+            </li>
+            <li class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:check" data-width="16" data-height="16" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"></path></svg>
+              Mise en avant de vos points forts
+            </li>
+          </ul>
+        </div>
+
+        <div class="rounded-2xl bg-white/5 p-6 ring-1 ring-white/10">
+          <div class="flex items-center justify-between">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-white/5 ring-1 ring-white/10">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="22" height="22" viewBox="0 0 24 24" data-icon="lucide:mail" data-width="22" data-height="22" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect width="20" height="16" x="2" y="4" rx="2"></rect></g></svg>
+            </div>
+            <span class="text-xs text-slate-300">Contact</span>
+          </div>
+          <div class="mt-4 text-lg font-semibold tracking-tight">Formulaires &amp; demandes</div>
+          <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+            Formulaire simple, collecte des infos utiles, réponse rapide et claire.
+          </p>
+          <ul class="mt-4 space-y-2 text-xs text-slate-300">
+            <li class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:check" data-width="16" data-height="16" data-stroke-width="1.5" class=""><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5" class=""></path></svg>
+              Champs pertinents (budget, délai…)
+            </li>
+            <li class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:check" data-width="16" data-height="16" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"></path></svg>
+              Texte de réassurance (données)
+            </li>
+            <li class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:check" data-width="16" data-height="16" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"></path></svg>
+              Options WhatsApp / email / tel
+            </li>
+          </ul>
+        </div>
+
+        <div class="rounded-2xl bg-white/5 p-6 ring-1 ring-white/10">
+          <div class="flex items-center justify-between">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-white/5 ring-1 ring-white/10">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="22" height="22" viewBox="0 0 24 24" data-icon="lucide:wrench" data-width="22" data-height="22" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"></path></svg>
+            </div>
+            <span class="text-xs text-slate-300">Option</span>
+          </div>
+          <div class="mt-4 text-lg font-semibold tracking-tight">Maintenance</div>
+          <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+            Mises à jour, petites modifications, suivi et amélioration continue si besoin.
+          </p>
+          <ul class="mt-4 space-y-2 text-xs text-slate-300">
+            <li class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:check" data-width="16" data-height="16" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"></path></svg>
+              Correctifs &amp; évolutions
+            </li>
+            <li class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:check" data-width="16" data-height="16" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"></path></svg>
+              Conseils &amp; amélioration UX
+            </li>
+            <li class="flex items-start gap-2">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:check" data-width="16" data-height="16" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"></path></svg>
+              Suivi simple et transparent
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="py-12 sm:py-16">
+      <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 p-6 sm:p-8">
+        <div class="grid gap-8 lg:grid-cols-3 lg:items-start">
+          <div>
+            <div class="text-xs text-slate-300">Méthode</div>
+            <h2 class="mt-2 text-3xl font-semibold tracking-tight text-slate-100 sm:text-4xl">Un process simple, sans prise de tête</h2>
+            <p class="mt-3 text-sm text-slate-300 sm:text-base">
+              Vous savez où on va, ce qu’on fait, et ce que vous recevez.
+            </p>
+          </div>
+
+          <div class="lg:col-span-2 grid gap-4 sm:grid-cols-2">
+            <div class="rounded-2xl bg-slate-950/40 ring-1 ring-white/10 p-5">
+              <div class="flex items-center justify-between">
+                <div class="inline-flex items-center gap-2 text-xs text-slate-300">
+                  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:message-square" data-width="18" data-height="18" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"></path></svg>
+                  Étape 1
+                </div>
+                <span class="text-xs text-slate-300">Brief</span>
+              </div>
+              <div class="mt-3 text-lg font-semibold tracking-tight">On clarifie votre besoin</div>
+              <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+                Objectif, offre, cible, pages, exemples, et contenu existant.
+              </p>
+            </div>
+
+            <div class="rounded-2xl bg-slate-950/40 ring-1 ring-white/10 p-5">
+              <div class="flex items-center justify-between">
+                <div class="inline-flex items-center gap-2 text-xs text-slate-300">
+                  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:layout-dashboard" data-width="18" data-height="18" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="7" height="9" x="3" y="3" rx="1"></rect><rect width="7" height="5" x="14" y="3" rx="1"></rect><rect width="7" height="9" x="14" y="12" rx="1"></rect><rect width="7" height="5" x="3" y="16" rx="1"></rect></g></svg>
+                  Étape 2
+                </div>
+                <span class="text-xs text-slate-300">Structure</span>
+              </div>
+              <div class="mt-3 text-lg font-semibold tracking-tight">Maquette &amp; contenu</div>
+              <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+                Une structure logique avec un texte clair et des sections utiles.
+              </p>
+            </div>
+
+            <div class="rounded-2xl bg-slate-950/40 ring-1 ring-white/10 p-5">
+              <div class="flex items-center justify-between">
+                <div class="inline-flex items-center gap-2 text-xs text-slate-300">
+                  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:code" data-width="18" data-height="18" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m16 18l6-6l-6-6M8 6l-6 6l6 6"></path></svg>
+                  Étape 3
+                </div>
+                <span class="text-xs text-slate-300">Réalisation</span>
+              </div>
+              <div class="mt-3 text-lg font-semibold tracking-tight">Développement</div>
+              <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+                Site rapide, responsive, propre, et prêt pour être publié.
+              </p>
+            </div>
+
+            <div class="rounded-2xl bg-slate-950/40 ring-1 ring-white/10 p-5">
+              <div class="flex items-center justify-between">
+                <div class="inline-flex items-center gap-2 text-xs text-slate-300">
+                  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:rocket" data-width="18" data-height="18" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2"></path><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0m1 7v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path></g></svg>
+                  Étape 4
+                </div>
+                <span class="text-xs text-slate-300">Mise en ligne</span>
+              </div>
+              <div class="mt-3 text-lg font-semibold tracking-tight">Publication &amp; suivi</div>
+              <p class="mt-2 text-sm text-slate-300 leading-relaxed">
+                Mise en ligne, vérifications, et ajustements si nécessaire.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div class="flex flex-wrap gap-2 text-xs text-slate-300">
+            <span class="inline-flex items-center gap-2 rounded-full bg-white/5 px-3 py-1 ring-1 ring-white/10">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:file-text" data-width="16" data-height="16" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5M10 9H8m8 4H8m8 4H8"></path></g></svg>
+              Devis &amp; livrables clairs
+            </span>
+            <span class="inline-flex items-center gap-2 rounded-full bg-white/5 px-3 py-1 ring-1 ring-white/10">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:calendar" data-width="16" data-height="16" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M8 2v4m8-4v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></g></svg>
+              Planning simple
+            </span>
+            <span class="inline-flex items-center gap-2 rounded-full bg-white/5 px-3 py-1 ring-1 ring-white/10">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:zap" data-width="16" data-height="16" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg>
+              Résultat net
+            </span>
+          </div>
+          <a href="#contact" class="inline-flex items-center justify-center gap-2 rounded-lg bg-white/5 px-4 py-3 text-sm font-semibold text-slate-100 ring-1 ring-white/10 hover:bg-white/10">
+            <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:arrow-right" data-width="18" data-height="18" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7-7l7 7l-7 7"></path></svg>
+            Parler de votre projet
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Realisations -->
+    <section id="realisations" class="py-12 sm:py-16">
+      <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <div class="text-xs text-slate-300">Réalisations</div>
+          <h2 class="mt-2 text-3xl font-semibold tracking-tight text-slate-100 sm:text-4xl">Exemples de formats</h2>
+          <p class="mt-3 text-sm text-slate-300 sm:text-base">
+            Remplacez ces cartes par vos projets (captures, lien, description).
+          </p>
+        </div>
+        <div class="text-xs text-slate-300">
+          Astuce : 3 à 6 projets suffisent pour inspirer confiance.
+        </div>
+      </div>
+
+      <div class="mt-8 grid gap-4 lg:grid-cols-3">
+        <article class="group rounded-2xl bg-white/5 ring-1 ring-white/10 overflow-hidden">
+          <div class="p-6">
+            <div class="flex items-center justify-between gap-4">
+              <div>
+                <div class="text-xs text-slate-300">Artisan</div>
+                <div class="mt-1 text-lg font-semibold tracking-tight text-slate-100">Site vitrine — Services</div>
+              </div>
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-white/5 ring-1 ring-white/10">
+                <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="22" height="22" viewBox="0 0 24 24" data-icon="lucide:hammer" data-width="22" data-height="22" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m15 12l-9.373 9.373a1 1 0 0 1-3.001-3L12 9m6 6l4-4"></path><path d="m21.5 11.5l-1.914-1.914A2 2 0 0 1 19 8.172v-.344a2 2 0 0 0-.586-1.414l-1.657-1.657A6 6 0 0 0 12.516 3H9l1.243 1.243A6 6 0 0 1 12 8.485V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5"></path></g></svg>
+              </div>
+            </div>
+            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+              Pages : Accueil, Services, Réalisations, Avis, Contact. CTA “Devis” visible.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2 text-xs text-slate-300">
+              <span class="rounded-full bg-white/5 px-3 py-1 ring-1 ring-white/10">Local</span>
+              <span class="rounded-full bg-white/5 px-3 py-1 ring-1 ring-white/10">Rapide</span>
+              <span class="rounded-full bg-white/5 px-3 py-1 ring-1 ring-white/10">Clair</span>
+            </div>
+          </div>
+          <div class="border-t border-white/10 bg-slate-950/30 p-4">
+            <button data-toast="Exemple : ajoutez ici un lien vers le projet (ou une maquette)." class="w-full inline-flex items-center justify-center gap-2 rounded-lg bg-white/5 px-4 py-2.5 text-sm font-semibold text-slate-100 ring-1 ring-white/10 hover:bg-white/10">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:external-link" data-width="18" data-height="18" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 3h6v6m-11 5L21 3m-3 10v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg>
+              Ouvrir l’exemple
+            </button>
+          </div>
+        </article>
+
+        <article class="group rounded-2xl bg-white/5 ring-1 ring-white/10 overflow-hidden">
+          <div class="p-6">
+            <div class="flex items-center justify-between gap-4">
+              <div>
+                <div class="text-xs text-slate-300">Commerce</div>
+                <div class="mt-1 text-lg font-semibold tracking-tight text-slate-100">Landing — Offre</div>
+              </div>
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-white/5 ring-1 ring-white/10">
+                <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="22" height="22" viewBox="0 0 24 24" data-icon="lucide:store" data-width="22" data-height="22" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5m8.774-10.69a1.12 1.12 0 0 0-1.549 0a2.5 2.5 0 0 1-3.451 0a1.12 1.12 0 0 0-1.548 0a2.5 2.5 0 0 1-3.452 0a1.12 1.12 0 0 0-1.549 0a2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"></path><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"></path></g></svg>
+              </div>
+            </div>
+            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+              Mise en avant d’une offre, témoignages, FAQ, bouton réservation/contact.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2 text-xs text-slate-300">
+              <span class="rounded-full bg-white/5 px-3 py-1 ring-1 ring-white/10">Conversion</span>
+              <span class="rounded-full bg-white/5 px-3 py-1 ring-1 ring-white/10">CTA</span>
+              <span class="rounded-full bg-white/5 px-3 py-1 ring-1 ring-white/10">Lisible</span>
+            </div>
+          </div>
+          <div class="border-t border-white/10 bg-slate-950/30 p-4">
+            <button data-toast="Exemple : intégrez un bouton vers votre page de démo." class="w-full inline-flex items-center justify-center gap-2 rounded-lg bg-white/5 px-4 py-2.5 text-sm font-semibold text-slate-100 ring-1 ring-white/10 hover:bg-white/10">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:external-link" data-width="18" data-height="18" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 3h6v6m-11 5L21 3m-3 10v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg>
+              Ouvrir l’exemple
+            </button>
+          </div>
+        </article>
+
+        <article class="group rounded-2xl bg-white/5 ring-1 ring-white/10 overflow-hidden">
+          <div class="p-6">
+            <div class="flex items-center justify-between gap-4">
+              <div>
+                <div class="text-xs text-slate-300">Entreprisediv&gt;
+                <div class="mt-1 text-lg font-semibold tracking-tight text-slate-100">Site — Présentation</div>
+              </div>
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-white/5 ring-1 ring-white/10">
+                <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="22" height="22" viewBox="0 0 24 24" data-icon="lucide:briefcase" data-width="22" data-height="22" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path><rect width="20" height="14" x="2" y="6" rx="2"></rect></g></svg>
+              </div>
+            </div>
+            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+              Pages : À propos, Services, Études de cas, Contact. Image de marque cohérente.
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2 text-xs text-slate-300">
+              <span class="rounded-full bg-white/5 px-3 py-1 ring-1 ring-white/10">Crédibilité</span>
+              <span class="rounded-full bg-white/5 px-3 py-1 ring-1 ring-white/10">Structure</span>
+              <span class="rounded-full bg-white/5 px-3 py-1 ring-1 ring-white/10">SEO</span>
+            </div>
+          </div>
+          <div class="border-t border-white/10 bg-slate-950/30 p-4">
+            <button data-toast="Exemple : remplacez ce bouton par un lien réel vers votre projet." class="w-full inline-flex items-center justify-center gap-2 rounded-lg bg-white/5 px-4 py-2.5 text-sm font-semibold text-slate-100 ring-1 ring-white/10 hover:bg-white/10">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:external-link" data-width="18" data-height="18" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 3h6v6m-11 5L21 3m-3 10v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg>
+              Ouvrir l’exemple
+            </button>
+          </div>
+        </div></article>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-12 sm:py-16">
+      <div class="grid gap-8 lg:grid-cols-3">
+        <div>
+          <div class="text-xs text-slate-300">FAQ</div>
+          <h2 class="mt-2 text-3xl font-semibold tracking-tight text-slate-100 sm:text-4xl">Questions fréquentes</h2>
+          <p class="mt-3 text-sm text-slate-300 sm:text-base">
+            Des réponses rapides pour décider sereinement.
+          </p>
+        </div>
+
+        <div class="lg:col-span-2 space-y-3">
+          <details class="group rounded-2xl bg-white/5 ring-1 ring-white/10 p-5 open:bg-white/7">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4">
+              <span class="text-sm font-semibold tracking-tight text-slate-100">Combien de temps pour un site vitrine ?</span>
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:chevron-down" data-width="18" data-height="18" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg>
+            </summary>
+            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+              Cela dépend du nombre de pages et du contenu fourni. En général, quelques jours à quelques semaines.
+            </p>
+          </details>
+
+          <details class="group rounded-2xl bg-white/5 ring-1 ring-white/10 p-5">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4">
+              <span class="text-sm font-semibold tracking-tight text-slate-100">Est-ce que vous vous occupez du contenu ?</span>
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:chevron-down" data-width="18" data-height="18" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg>
+            </summary>
+            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+              Oui, je peux vous aider à structurer et rédiger un contenu clair (à partir de vos informations), et à organiser vos visuels.
+            </p>
+          </details>
+
+          <details class="group rounded-2xl bg-white/5 ring-1 ring-white/10 p-5">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4">
+              <span class="text-sm font-semibold tracking-tight text-slate-100">Proposez-vous la maintenance ?</span>
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:chevron-down" data-width="18" data-height="18" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg>
+            </summary>
+            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+              Oui, en option : corrections, mises à jour, ajouts de sections, et suivi léger pour garder un site propre dans le temps.
+            </p>
+          </details>
+
+          <details class="group rounded-2xl bg-white/5 ring-1 ring-white/10 p-5">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4">
+              <span class="text-sm font-semibold tracking-tight text-slate-100">Le site sera-t-il adapté mobile ?</span>
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:chevron-down" data-width="18" data-height="18" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m6 9l6 6l6-6"></path></svg>
+            </summary>
+            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+              Oui, le design est pensé “mobile-first” et s’adapte ensuite aux tablettes et aux écrans plus larges.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-12 sm:py-16">
+      <div class="rounded-2xl bg-white/5 ring-1 ring-white/10 overflow-hidden">
+        <div class="grid gap-0 lg:grid-cols-5">
+          <div class="lg:col-span-2 border-b lg:border-b-0 lg:border-r border-white/10 p-6 sm:p-8">
+            <div class="text-xs text-slate-300">Contact</div>
+            <h2 class="mt-2 text-3xl font-semibold tracking-tight text-slate-100 sm:text-4xl">Parlez-moi de votre projet</h2>
+            <p class="mt-3 text-sm text-slate-300 sm:text-base">
+              Décrivez votre activité et ce que vous souhaitez. Je vous réponds avec une proposition claire.
+            </p>
+
+            <div class="mt-6 space-y-3">
+              <div class="rounded-xl bg-slate-950/40 ring-1 ring-white/10 p-4">
+                <div class="flex items-start gap-3">
+                  <div class="mt-0.5 flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 ring-1 ring-white/10">
+                    <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:badge-check" data-width="18" data-height="18" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77a4 4 0 0 1 6.74 0a4 4 0 0 1 4.78 4.78a4 4 0 0 1 0 6.74a4 4 0 0 1-4.77 4.78a4 4 0 0 1-6.75 0a4 4 0 0 1-4.78-4.77a4 4 0 0 1 0-6.76"></path><path d="m9 12l2 2l4-4"></path></g></svg>
+                  </div>
+                  <div>
+                    <div class="text-sm font-semibold tracking-tight">Ce que vous recevez</div>
+                    <div class="mt-1 text-xs text-slate-300/90">Un site propre + conseils + mise en ligne (selon besoin).</div>
+                  </div>
+                </div>
+              </div>
+              <div class="rounded-xl bg-slate-950/40 ring-1 ring-white/10 p-4">
+                <div class="flex items-start gap-3">
+                  <div class="mt-0.5 flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 ring-1 ring-white/10">
+                    <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:lock" data-width="18" data-height="18" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></g></svg>
+                  </div>
+                  <div>
+                    <div class="text-sm font-semibold tracking-tight">Données</div>
+                    <div class="mt-1 text-xs text-slate-300/90">Vos informations restent confidentielles.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 grid gap-3 sm:grid-cols-2">
+              <button id="copyEmailBtn" class="inline-flex items-center justify-center gap-2 rounded-lg bg-white/5 px-4 py-3 text-sm font-semibold text-slate-100 ring-1 ring-white/10 hover:bg-white/10">
+                <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:copy" data-width="18" data-height="18" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></g></svg>
+                Copier l’email
+              </button>
+              <a id="callLink" href="tel:+33000000000" class="inline-flex items-center justify-center gap-2 rounded-lg bg-white px-4 py-3 text-sm font-semibold text-slate-900 hover:bg-white/90">
+                <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:phone-call" data-width="18" data-height="18" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 2a9 9 0 0 1 9 9m-9-5a5 5 0 0 1 5 5m-4.168 5.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"></path></svg>
+                Appeler
+              </a>
+            </div>
+
+            <div class="mt-4 text-xs text-slate-300">
+              Email : <span id="emailText" class="font-semibold text-slate-100">agsconcept@outlook.com</span>
+              <span class="text-slate-400">•</span>
+              Téléphone : <span class="font-semibold text-slate-100">+33 7 82 92 86 20</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-3 p-6 sm:p-8">
+            <form id="contactForm" class="grid gap-4">
+              <div class="grid gap-4 sm:grid-cols-2">
+                <label class="grid gap-2">
+                  <span class="text-xs text-slate-300">Nom</span>
+                  <input id="name" required="" type="text" placeholder="Votre nom" class="w-full rounded-xl bg-slate-950/40 px-4 py-3 text-sm text-slate-100 placeholder:text-slate-400 ring-1 ring-white/10 focus:outline-none focus:ring-2 focus:ring-sky-400/40">
+                </label>
+                <label class="grid gap-2">
+                  <span class="text-xs text-slate-300">Email</span>
+                  <input id="email" required="" type="email" placeholder="vous@exemple.com" class="w-full rounded-xl bg-slate-950/40 px-4 py-3 text-sm text-slate-100 placeholder:text-slate-400 ring-1 ring-white/10 focus:outline-none focus:ring-2 focus:ring-sky-400/40">
+                </label>
+              </div>
+
+              <div class="grid gap-4 sm:grid-cols-2">
+                <label class="grid gap-2">
+                  <span class="text-xs text-slate-300">Activité</span>
+                  <input id="activity" type="text" placeholder="Artisan, commerce, entreprise…" class="w-full rounded-xl bg-slate-950/40 px-4 py-3 text-sm text-slate-100 placeholder:text-slate-400 ring-1 ring-white/10 focus:outline-none focus:ring-2 focus:ring-sky-400/40">
+                </label>
+                <label class="grid gap-2">
+                  <span class="text-xs text-slate-300">Délai souhaité</span>
+                  <input id="timeline" type="text" placeholder="Ex : 2 semaines" class="w-full rounded-xl bg-slate-950/40 px-4 py-3 text-sm text-slate-100 placeholder:text-slate-400 ring-1 ring-white/10 focus:outline-none focus:ring-2 focus:ring-sky-400/40">
+                </label>
+              </div>
+
+              <label class="grid gap-2">
+                <span class="text-xs text-slate-300">Message</span>
+                <textarea id="message" required="" rows="6" placeholder="Décrivez votre besoin, les pages souhaitées, un exemple de site que vous aimez…" class="w-full resize-none rounded-xl bg-slate-950/40 px-4 py-3 text-sm text-slate-100 placeholder:text-slate-400 ring-1 ring-white/10 focus:outline-none focus:ring-2 focus:ring-sky-400/40"></textarea>
+              </label>
+
+              <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                <div class="text-xs text-slate-300">
+                  En cliquant, vous générez un email pré-rempli (vous gardez le contrôle).
+                </div>
+                <div class="flex flex-col gap-3 sm:flex-row">
+                  <button type="button" id="prefillBtn" class="inline-flex items-center justify-center gap-2 rounded-lg bg-white/5 px-4 py-3 text-sm font-semibold text-slate-100 ring-1 ring-white/10 hover:bg-white/10">
+                    <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:wand-sparkles" data-width="18" data-height="18" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m21.64 3.64l-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72M14 7l3 3M5 6v4m14 4v4M10 2v2M7 8H3m18 8h-4M11 3H9"></path></svg>
+                    Pré-remplir un exemple
+                  </button>
+                  <button type="submit" class="inline-flex items-center justify-center gap-2 rounded-lg bg-white px-4 py-3 text-sm font-semibold text-slate-900 hover:bg-white/90">
+                    <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:send" data-width="18" data-height="18" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11zm7.318-19.539l-10.94 10.939"></path></svg>
+                    Envoyer la demande
+                  </button>
+                </div>
+              </div>
+
+              <div class="mt-2 rounded-xl bg-slate-950/40 ring-1 ring-white/10 p-4">
+                <div class="flex items-start gap-3">
+                  <div class="mt-0.5 flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 ring-1 ring-white/10">
+                    <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:info" data-width="18" data-height="18" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4m0-4h.01"></path></g></svg>
+                  </div>
+                  <div>
+                    <div class="text-sm font-semibold tracking-tight">Conseil</div>
+                    <div class="mt-1 text-xs text-slate-300/90">
+                      Plus votre message est précis (objectif, pages, exemple, délai), plus je peux vous répondre vite.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 bg-slate-950/60 backdrop-blur-xl">
+    <div class="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6">
+      <div class="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+        <div class="flex items-center gap-3">
+          <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-white/5 ring-1 ring-white/10">
+            <span class="text-sm font-semibold tracking-tight">AGS</span>
+          </div>
+          <div class="leading-tight">
+            <div class="text-sm font-semibold tracking-tight">AGS Concept</div>
+            <div class="text-xs text-slate-300/80">Sites web pour pros</div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <a href="#services" class="rounded-lg px-3 py-2 text-xs text-slate-300 hover:bg-white/5 hover:text-slate-100">Services</a>
+          <a href="#process" class="rounded-lg px-3 py-2 text-xs text-slate-300 hover:bg-white/5 hover:text-slate-100">Méthode</a>
+          <a href="#realisations" class="rounded-lg px-3 py-2 text-xs text-slate-300 hover:bg-white/5 hover:text-slate-100">Réalisations</a>
+          <a href="#contact" class="rounded-lg px-3 py-2 text-xs text-slate-300 hover:bg-white/5 hover:text-slate-100">Contact</a>
+        </div>
+      </div>
+
+      <div class="mt-6 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between text-xs text-slate-400">
+        <div>© <span id="year">2025</span> AGS Concept. Tous droits réservés.</div>
+        <div class="flex items-center gap-2">
+          <span class="inline-flex items-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:map-pin" data-width="16" data-height="16" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></g></svg>
+            France
+          </span>
+          <span class="text-slate-600">•</span>
+          <span class="inline-flex items-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="16" height="16" viewBox="0 0 24 24" data-icon="lucide:mail" data-width="16" data-height="16" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect width="20" height="16" x="2" y="4" rx="2"></rect></g></svg>
+            agsconcept@outlook.com
+          </span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div id="toast" class="fixed bottom-4 left-1/2 z-50 hidden w-[min(34rem,calc(100%-2rem))] -translate-x-1/2">
+    <div class="rounded-2xl bg-slate-900/80 backdrop-blur-xl ring-1 ring-white/10 p-4">
+      <div class="flex items-start gap-3">
+        <div class="mt-0.5 flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 ring-1 ring-white/10">
+          <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" id="toastIcon" data-icon="lucide:info" data-width="18" data-height="18" data-stroke-width="1.5"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4m0-4h.01"></path></g></svg>
+        </div>
+        <div class="min-w-0 flex-1">
+          <div id="toastTitle" class="text-sm font-semibold tracking-tight text-slate-100">Info</div>
+          <div id="toastMsg" class="mt-1 text-xs text-slate-300 leading-relaxed">Message</div>
+        </div>
+        <button id="toastClose" class="rounded-lg p-2 text-slate-300 hover:bg-white/5 hover:text-slate-100">
+          <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="18" height="18" viewBox="0 0 24 24" data-icon="lucide:x" data-width="18" data-height="18" data-stroke-width="1.5"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 6L6 18M6 6l12 12"></path></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const year = document.getElementById('year');
+    const toast = document.getElementById('toast');
+    const toastTitle = document.getElementById('toastTitle');
+    const toastMsg = document.getElementById('toastMsg');
+    const toastClose = document.getElementById('toastClose');
+    const toastIcon = document.getElementById('toastIcon');
+
+    year.textContent = new Date().getFullYear();
+
+    function showToast({ title = 'Info', msg = '', icon = 'lucide:info' } = {}) {
+      toastTitle.textContent = title;
+      toastMsg.textContent = msg;
+      toastIcon.setAttribute('data-icon', icon);
+      toast.classList.remove('hidden');
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => toast.classList.add('hidden'), 4200);
+    }
+
+    toastClose.addEventListener('click', () => toast.classList.add('hidden'));
+
+    menuBtn?.addEventListener('click', () => {
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      menuBtn.querySelector('.iconify')?.setAttribute('data-icon', isOpen ? 'lucide:menu' : 'lucide:x');
+    });
+
+    document.querySelectorAll('#mobileMenu a').forEach(a => {
+      a.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuBtn.querySelector('.iconify')?.setAttribute('data-icon', 'lucide:menu');
+      });
+    });
+
+    // Demo buttons
+    document.querySelectorAll('[data-toast]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        showToast({
+          title: 'Exemple',
+          msg: btn.getAttribute('data-toast'),
+          icon: 'lucide:external-link'
+        });
+      });
+    });
+
+    // Contact helpers
+    const emailText = document.getElementById('emailText');
+    const copyEmailBtn = document.getElementById('copyEmailBtn');
+
+    copyEmailBtn.addEventListener('click', async () => {
+      const email = emailText.textContent.trim();
+      try {
+        await navigator.clipboard.writeText(email);
+        showToast({ title: 'Copié', msg: 'Email copié dans le presse-papiers.', icon: 'lucide:check-circle' });
+      } catch (e) {
+        showToast({ title: 'Action', msg: 'Copie non disponible. Sélectionnez et copiez l’email manuellement.', icon: 'lucide:copy' });
+      }
+    });
+
+    const prefillBtn = document.getElementById('prefillBtn');
+    prefillBtn.addEventListener('click', () => {
+      const name = document.getElementById('name');
+      const email = document.getElementById('email');
+      const activity = document.getElementById('activity');
+      const timeline = document.getElementById('timeline');
+      const message = document.getElementById('message');
+
+      if (!name.value) name.value = 'Prénom Nom';
+      if (!email.value) email.value = 'vous@exemple.com';
+      if (!activity.value) activity.value = 'Artisan / Commerce / Entreprise';
+      if (!timeline.value) timeline.value = '2 à 3 semaines';
+
+      if (!message.value) {
+        message.value =
+`Bonjour AGS Concept,
+
+Je souhaite créer/moderniser un site web pour mon activité (${activity.value}).
+
+Objectif : présenter mon entreprise et recevoir des demandes de devis.
+Pages souhaitées : Accueil, Services, Réalisations, À propos, Contact.
+J’ai déjà : logo, quelques photos, description des services.
+Délai souhaité : ${timeline.value}.
+
+Pouvez-vous me proposer un devis et un planning ?
+
+Merci,
+${name.value}`;
+      }
+
+      showToast({ title: 'Exemple ajouté', msg: 'Un contenu de message a été pré-rempli.', icon: 'lucide:wand-sparkles' });
+    });
+
+    const contactForm = document.getElementById('contactForm');
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const activity = document.getElementById('activity').value.trim();
+      const timeline = document.getElementById('timeline').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      const to = emailText.textContent.trim();
+      const subject = encodeURIComponent(`Demande de devis — ${name}${activity ? ' (' + activity + ')' : ''}`);
+      const body = encodeURIComponent(
+`Nom : ${name}
+Email : ${email}
+Activité : ${activity || '-'}
+Délai souhaité : ${timeline || '-'}
+
+Message :
+${message}`
+      );
+
+      const mailto = `mailto:${to}?subject=${subject}&body=${body}`;
+      window.location.href = mailto;
+
+      showToast({ title: 'Prêt à envoyer', msg: 'Votre application mail s’ouvre avec un email pré-rempli.', icon: 'lucide:send' });
+    });
+
+    // Smooth-ish anchor focus
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', () => {
+        const id = a.getAttribute('href');
+        if (!id || id === '#') return;
+        const el = document.querySelector(id);
+        if (el) setTimeout(() => el.setAttribute('tabindex', '-1'), 0);
+      });
+    });
+  </script>
+
+</body></html>
